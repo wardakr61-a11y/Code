@@ -1,0 +1,177 @@
+﻿<!DOCTYPE html>
+<html lang="ps" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>فري انټرنیټ</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Tahoma, Arial, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background: linear-gradient(135deg, #07111f, #102a43);
+      color: white;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .container {
+      width: 92%;
+      max-width: 500px;
+      margin-top: 70px;
+      text-align: center;
+    }
+
+    .card {
+      padding: 35px 25px;
+      border-radius: 25px;
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(15px);
+      -webkit-backdrop-filter: blur(15px);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+    }
+
+    .icon {
+      width: 80px;
+      height: 80px;
+      margin: 0 auto 20px;
+      border-radius: 50%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 38px;
+      background: linear-gradient(135deg, #00d4ff, #0072ff);
+      box-shadow: 0 0 30px rgba(0, 174, 255, 0.4);
+    }
+
+    h1 {
+      font-size: 28px;
+      margin-bottom: 12px;
+    }
+
+    p {
+      color: #c9d6e5;
+      line-height: 1.9;
+      font-size: 15px;
+    }
+
+    .free-label {
+      margin-top: 25px;
+      display: inline-block;
+      padding: 12px 25px;
+      border-radius: 30px;
+      background: rgba(0, 255, 150, 0.12);
+      border: 1px solid rgba(0, 255, 150, 0.35);
+      color: #35ffa7;
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    .btn {
+      display: block;
+      width: 100%;
+      margin-top: 20px;
+      padding: 16px;
+      border: none;
+      border-radius: 15px;
+      cursor: pointer;
+      font-size: 18px;
+      font-weight: bold;
+      color: white;
+      background: linear-gradient(135deg, #00c6ff, #0072ff);
+      box-shadow: 0 8px 25px rgba(0, 114, 255, 0.35);
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 30px rgba(0, 174, 255, 0.5);
+    }
+
+    .btn:active {
+      transform: scale(0.97);
+    }
+
+    footer {
+      width: 100%;
+      margin-top: auto;
+      padding: 22px;
+      text-align: center;
+      background: rgba(0, 0, 0, 0.25);
+      color: #9fb0c3;
+      font-size: 14px;
+    }
+
+    .footer-title {
+      color: white;
+      font-weight: bold;
+      margin-bottom: 7px;
+    }
+
+    @media (max-width: 500px) {
+      .container {
+        margin-top: 35px;
+      }
+
+      h1 {
+        font-size: 24px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <div class="card">
+
+      <div class="icon">🌐</div>
+
+      <h1>ښه راغلاست</h1>
+
+      <p>
+        د لاندې تڼۍ په کلیک کولو سره خپل ټاکل شوی لینک خلاص کړئ.
+      </p>
+
+      <div class="free-label">
+        🚀 فري انټرنیټ
+      </div>
+
+      <button class="btn" onclick="openLink()">
+        ▶ لینک خلاص کړئ
+      </button>
+
+    </div>
+
+  </div>
+
+  <footer>
+    <div class="footer-title">
+      🌐 Free Internet
+    </div>
+
+    © 2026 ټول حقوق خوندي دي
+  </footer>
+
+
+  <script>
+    function openLink() {
+
+      // دلته خپل YouTube یا بل لینک ولیکئ
+      const link = "https://www.youtube.com/";
+
+      window.open(link, "_blank");
+    }
+  </script>
+
+</body>
+</html>
